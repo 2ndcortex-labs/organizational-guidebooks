@@ -1,6 +1,12 @@
-# 2nd Cortex Labs — Roadwork Guidebook Templates
+# 2nd Cortex Labs — Organizational Guidebook Templates
 
-Reusable, organization-wide **Roadwork Guidebook Templates** (`kind: template`) capturing 2nd Cortex Labs' preferred architectures, stacks, vendors, standards, and engineering judgements.
+> [!IMPORTANT]
+> **Template Store Only — Do Not Reference Directly From Any Project or Atlas**
+> Every `<slug>.md` file in this repository is an organization-level **starting-point template** (`kind: template`, `atlas: ""`, `destination: ""`).
+> **Never reference this repository or its files directly as a live Project or Atlas guidebook, and never attach it as a Project Target or Reference repository.**
+> Always copy and tailor templates into each Project/Crew's own `roadwork/guidebooks/<slug>.md` via `/roadwork-guidebook` (which saves the original template as `<slug>.source.md`).
+
+Reusable, organization-wide **Guidebook Templates** (`kind: template`) capturing 2nd Cortex Labs' default starting-point architectures, stacks, vendors, standards, and engineering judgements.
 
 ## Available Templates
 
@@ -20,7 +26,7 @@ Reusable, organization-wide **Roadwork Guidebook Templates** (`kind: template`) 
 Point your project's `guidebook-templates` setting (in `roadwork/config.json` or via `ROADWORK_CONFIG` in `.claude/settings.json`) to this repository:
 
 ```text
-/roadwork-config guidebook-templates https://github.com/2ndcortex-labs/cc-dispatch-guidebooks
+/roadwork-config guidebook-templates https://github.com/2ndcortex-labs/organizational-guidebooks
 ```
 
 Or via `ROADWORK_CONFIG` in `.claude/settings.json`:
@@ -28,7 +34,7 @@ Or via `ROADWORK_CONFIG` in `.claude/settings.json`:
 ```json
 {
   "env": {
-    "ROADWORK_CONFIG": "{\"guidebook-templates\":\"https://github.com/2ndcortex-labs/cc-dispatch-guidebooks\"}"
+    "ROADWORK_CONFIG": "{\"guidebook-templates\":\"https://github.com/2ndcortex-labs/organizational-guidebooks\"}"
   }
 }
 ```
