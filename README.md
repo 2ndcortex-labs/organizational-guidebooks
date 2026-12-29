@@ -1,10 +1,10 @@
 # 2nd Cortex Labs — Organizational Guidebook Templates
 
 > [!IMPORTANT]
-> **Template Store Only — Do Not Reference Directly From Any Project or Atlas**
-> Every `<slug>.md` file in this repository is an organization-level **starting-point template** (`kind: template`, `atlas: ""`, `destination: ""`).
-> **Never reference this repository or its files directly as a live Project or Atlas guidebook, and never attach it as a Project Target or Reference repository.**
-> Always copy and tailor templates into each Project/Crew's own `roadwork/guidebooks/<slug>.md` via `/roadwork-guidebook` (which saves the original template as `<slug>.source.md`).
+> **Template Store Only — Do Not Reference Directly From Any Project**
+> Every `<slug>.md` file in this repository is an organization-level **starting-point template** (`kind: template`, `atlas: "<proprietary roadwork system value>"`, `destination: "<proprietary roadwork system value>"`).
+> **Never reference this repository or its files directly as a live project guidebook, and never attach it as a project Target or Reference repository.**
+> Always copy and tailor templates into your project's own local guidebooks directory (preserving `<slug>.source.md` if tracking upstream changes).
 
 Reusable, organization-wide **Guidebook Templates** (`kind: template`) capturing 2nd Cortex Labs' default starting-point architectures, stacks, vendors, standards, and engineering judgements.
 
@@ -21,27 +21,6 @@ Reusable, organization-wide **Guidebook Templates** (`kind: template`) capturing
 | [`sqlite-d1-persistence`](./sqlite-d1-persistence.md) | D1 / SQLite web apps, queues, orderbooks, audit logs, encrypted vaults |
 | [`ops-dashboards-and-ui`](./ops-dashboards-and-ui.md) | Operational dashboards, internal admin consoles, real-time monitoring UIs |
 
-## Use With Roadwork
+## Authoring a New Template
 
-Point your project's `guidebook-templates` setting (in `roadwork/config.json` or via `ROADWORK_CONFIG` in `.claude/settings.json`) to this repository:
-
-```text
-/roadwork-config guidebook-templates https://github.com/2ndcortex-labs/organizational-guidebooks
-```
-
-Or via `ROADWORK_CONFIG` in `.claude/settings.json`:
-
-```json
-{
-  "env": {
-    "ROADWORK_CONFIG": "{\"guidebook-templates\":\"https://github.com/2ndcortex-labs/organizational-guidebooks\"}"
-  }
-}
-```
-
-Then list and pull any template inside a Roadwork session:
-
-```text
-/roadwork-guidebook
-/roadwork-guidebook template: cloudflare-workers-d1
-```
+Start from [`GUIDEBOOK_TEMPLATE.md`](./GUIDEBOOK_TEMPLATE.md) when adding a new domain or stack template. Keep `kind: template`, `atlas: "<proprietary roadwork system value>"`, and `destination: "<proprietary roadwork system value>"` in the frontmatter.
